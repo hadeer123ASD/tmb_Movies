@@ -1,78 +1,175 @@
-# Movies
+# 🎬 Movies App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.5.
+A modern and responsive movie discovery web application built with **Angular** and powered by **The Movie Database (TMDB) API**.
 
-## Development server
+Users can explore trending and popular movies, search for any movie, view detailed information, and save their favorite movies.
 
-To start a local development server, run:
+---
+
+## 🚀 Features
+
+- 🎥 Browse Trending Movies
+- 🔥 Browse Popular Movies
+- 🔍 Search Movies
+- 📄 Movie Details Page
+- ❤️ Add / Remove Favorites
+- 📑 Pagination
+- 🎞️ Hero Banner
+- 🎭 Browse by Genres
+- 📱 Fully Responsive Design
+- ⚡ Fast UI with Angular Standalone Components
+
+---
+
+## 🛠️ Built With
+
+- Angular
+- TypeScript
+- PrimeNG
+- Swiper.js
+- Bootstrap 5
+- TMDB API
+- RxJS
+- CSS3
+
+---
+
+## 📸 Screenshots
+
+### Home
+
+> Add screenshot here
+
+```
+images/home.png
+```
+
+### Movie Details
+
+```
+images/details.png
+```
+
+### Search
+
+```
+images/search.png
+```
+
+### Favorites
+
+```
+images/favorites.png
+```
+
+---
+
+## 📂 Project Structure
+
+```
+src
+│
+├── app
+│   ├── core
+│   │   ├── models
+│   │   ├── services
+│   │   └── guards
+│   │
+│   ├── shared
+│   │   ├── components
+│   │   └── pipes
+│   │
+│   ├── features
+│   │   ├── home
+│   │   ├── movies
+│   │   ├── search
+│   │   ├── favorites
+│   │   └── about
+│   │
+│   └── layout
+│
+└── assets
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Movies.git
+```
+
+Go to project
+
+```bash
+cd Movies
+```
+
+Install packages
+
+```bash
+npm install
+```
+
+Run project
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## 🔑 API
 
-## Building
+This project uses **The Movie Database (TMDB)** API.
 
-To build the project run:
+Create your API key from
 
-```bash
-ng build
-```
+https://developer.themoviedb.org/
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Then add your API key inside your environment file.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## 📱 Responsive
 
-```bash
-ng test
-```
+The application is fully responsive and optimized for:
 
-## Running end-to-end tests
+- Desktop
+- Laptop
+- Tablet
+- Mobile
 
-For end-to-end (e2e) testing, run:
+---
 
-```bash
-ng e2e
-```
+## 🎯 Future Improvements
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+- Authentication
+- User Profile
+- Watchlist
+- Dark / Light Theme
+- Movie Trailers
+- Infinite Scroll
 
-## Additional Resources
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
-"# tmb_Movies" 
+## 👩‍💻 Author
+
+**Hadeer Mohammed**
+
+Frontend Developer
+
+- LinkedIn: https://www.linkedin.com/in/hadeer-mohammed
+- GitHub: https://github.com/hadeermohammedh
+
+---
+
+⭐ If you like this project, don't forget to give it a Star. 
